@@ -1,62 +1,84 @@
-# Hossein Valipour
+<div align="center">
 
-**Full Stack Mobile Developer & Software Team Lead**  
-Shiraz, Iran · Open to remote collaboration
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080d19,50:312e81,100:7c3aed&height=220&section=header&text=Hossein%20Valipour&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Founder%20%7C%20Engineer%20%7C%20AI%20Product%20Builder&descAlignY=58&descSize=17" alt="Hossein Valipour" />
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=22D3EE&center=true&vCenter=true&width=440&lines=Founder+%26+CEO+at+Neurasa;Building+intelligent+products;Engineering+scalable+systems;From+concept+to+production" alt="Founder and software engineer" />
 
-## About
+[![Neurasa](https://img.shields.io/badge/Neurasa-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://neurasa.ir)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/hosseinvalipour)
+[![Medium](https://img.shields.io/badge/Medium-111827?style=for-the-badge&logo=medium)](https://medium.com/@hosivay)
+[![Email](https://img.shields.io/badge/Email-312E81?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hosivay@gmail.com)
 
-I build and ship production-grade mobile and web applications end-to-end — from architecture and backend to UI and server deployment. With 5+ years of hands-on experience, I've independently launched products used by thousands of active users and led development teams delivering real-world software.
+</div>
 
-Currently working as Team Lead at **Lian Postquantum**, where I manage a 4-person engineering team, architect systems, and oversee the stability and growth of [Weekilaw](https://weekilaw.com) — a legal AI platform serving 5,000+ users.
+## 01 / About
 
----
+I'm a full-stack software engineer and technology entrepreneur with **6+ years of experience**. As Founder & CEO of **Neurasa**, I build AI products and lead engineering, product strategy, and business development.
 
-## Featured Products
+<div align="center">
 
-### Yara — AI-Powered Personal Management
-A cross-platform Flutter app for financial tracking and task management with AI-driven prioritization.  
-**2,000+ active users · Published on Android & iOS**  
-[yaraapp.ir](https://yaraapp.ir)
+| **6+ years** | **5,000+** | **500+** |
+|:---:|:---:|:---:|
+| Engineering experience | Weekilaw active users | Niva active users |
 
-### Weekilaw — Legal AI Platform
-An AI assistant for legal questions — serving general users and lawyers.  
-**5,000+ active users · Built and led by me at Lian Postquantum**  
-[weekilaw.com](https://weekilaw.com)
+</div>
 
-### Niva — Local AI Assistant
-A desktop app for Windows, macOS, and Linux — run local AI models with a clean Persian UI, no internet required.  
-**Community & Enterprise editions · RSA offline licensing**  
-[nivacore.ir](https://nivacore.ir)
+## 02 / Products
 
-### Vidana — Social Network (Coming Soon)
-A feature-rich social platform built for the Iranian market — daily challenges, communities, in-app economy.  
-*Currently in private beta.*
+<table>
+<tr><td width="50%" valign="top"><h3>✦ Neurasa Studio</h3><img src="https://img.shields.io/badge/Released-7C3AED?style=flat-square" alt="Released"/><p>Generative AI, specialized assistants, image and video generation, and creative tools.</p><a href="https://neurasa.ir/studio">Explore Studio →</a></td><td width="50%" valign="top"><h3>◈ Neurasa Smart Support</h3><img src="https://img.shields.io/badge/In_development-0891B2?style=flat-square" alt="In development"/><p>Intelligent customer support across websites and messaging platforms.</p></td></tr>
+<tr><td valign="top"><h3>⌘ Niva</h3><p>Local AI for Windows, macOS and Linux. Enterprise RAG, offline inference and RSA licensing.</p><a href="https://nivacore.ir">Explore Niva →</a></td><td valign="top"><h3>⚖ Weekilaw</h3><p>Legal AI platform serving 5,000+ active users. Former full-stack developer and team lead at Lian Postquantum.</p><a href="https://weekilaw.com">Explore Weekilaw →</a></td></tr>
+<tr><td valign="top"><h3>◇ Yara</h3><p>AI-powered personal finance and productivity with self-hosted Gemma 3 and offline-first architecture.</p><a href="https://yaraapp.ir">Explore Yara →</a></td><td valign="top"><h3>◎ Vidana</h3><p>Social networking, creator monetization, paid communities, messaging and virtual currency.</p></td></tr>
+</table>
 
----
+## 03 / Technology Stack
 
-## Tech Stack
+<div align="center">
 
-**Mobile:** Flutter · Dart · Riverpod · Flutter Web / PWA  
-**Backend:** Node.js · REST API · GraphQL · JWT  
-**Databases:** MongoDB · Supabase / PostgreSQL · Redis  
-**Infrastructure:** Docker · Nginx · MinIO · Linux Server Management  
-**Tools:** Git · GitHub Actions · CI/CD
+**Languages & Frameworks**
 
----
+<img src="https://skillicons.dev/icons?i=dart,flutter,js,ts,python,nodejs,express,bash&perline=8" alt="Dart, Flutter, JavaScript, TypeScript, Python, Node.js, Express, Bash" />
 
-## Open Source
+**Data & Infrastructure**
 
-| Project | Description | Stars |
-|---------|-------------|-------|
-| [codis](https://github.com/hosivay/codis) | Cross-platform local encryption app | ⭐ 6 |
-| [blackbird](https://github.com/hosivay/blackbird) | LAN messenger with real-time messaging | ⭐ 7 |
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,supabase,linux,docker,nginx,githubactions,git&perline=9" alt="PostgreSQL, MongoDB, SQLite, Supabase, Linux, Docker, Nginx, GitHub Actions, Git" />
 
----
+**AI Engineering**
 
-## Connect
+![LLM](https://img.shields.io/badge/LLM_Orchestration-312E81?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)
+![Agents](https://img.shields.io/badge/AI_Agents-0891B2?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-111827?style=for-the-badge)
+![Local AI](https://img.shields.io/badge/Local_Inference-312E81?style=for-the-badge)
 
-- LinkedIn: [linkedin.com/in/hosseinvalipour](https://linkedin.com/in/hosseinvalipour)  
-- Email: hosivay@gmail.com  
-- Telegram: [@hosivay](https://t.me/hosivay)
+</div>
+
+## 04 / Open Source
+
+| Repository | Description |
+|:---|:---|
+| [Codis](https://github.com/hosivay/codis) | Cross-platform local encryption application |
+| [Blackbird](https://github.com/hosivay/blackbird) | Real-time LAN messenger |
+
+## 05 / Writing
+
+- [I Thought Building AI Products Was Just About Calling an API](https://medium.com/@hosivay/i-thought-building-ai-products-was-just-about-calling-an-api-bbdc8b5a4e4c)
+- [I Stopped Paying ChatGPT to Do Work a Local AI Could Handle](https://medium.com/@hosivay/i-stopped-paying-chatgpt-to-do-work-a-local-ai-could-handle-61c80d90bfc3)
+- [FlutterZone](https://flutterzone.ir) — 20+ technical articles on Flutter and software architecture.
+
+## 06 / GitHub Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hosivay&bg_color=0d1117&color=c4b5fd&line=8b5cf6&point=22d3ee&hide_border=true" alt="GitHub contribution activity" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hosivay&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+<img width="49%" src="https://streak-stats.demolab.com?user=hosivay&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+**Building intelligent technology that solves real problems.**
+
+[Website](https://neurasa.ir) · [LinkedIn](https://linkedin.com/in/hosseinvalipour) · [Telegram](https://t.me/hosivay)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080d19,50:312e81,100:7c3aed&height=100&section=footer" alt="" />
+
+</div>
